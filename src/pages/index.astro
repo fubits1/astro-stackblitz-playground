@@ -1,0 +1,62 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Accordion from '../components/Accordion.svelte';
+---
+
+<Layout title="BRUTAL FAQ">
+  <main>
+    <div class="container">
+      <div class="header">
+        <h1>FREQUENTLY ASKED QUESTIONS</h1>
+        <p>GET YOUR ANSWERS HERE OR GET OUT!</p>
+      </div>
+      <Accordion client:load />
+    </div>
+  </main>
+</Layout>
+
+<style>
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+  }
+  
+  .header {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+  
+  h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    color: #000000;
+    margin: 0 0 1rem 0;
+    letter-spacing: 2px;
+    font-family: 'Courier New', monospace;
+    text-transform: uppercase;
+    text-shadow: 4px 4px 0px #ff0080;
+    line-height: 1.1;
+  }
+  
+  .header p {
+    font-size: 1.25rem;
+    color: #000000;
+    margin: 0;
+    font-weight: 700;
+    font-family: 'Courier New', monospace;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 2rem;
+      text-shadow: 2px 2px 0px #ff0080;
+    }
+    
+    .header p {
+      font-size: 1rem;
+    }
+  }
+</style>
